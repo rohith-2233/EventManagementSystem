@@ -1,0 +1,108 @@
+@relation EventData
+
+@attribute location {London,Manchester,Birmingham,Liverpool,Leeds,Edinburgh,Glasgow,Cardiff,Bristol,Coventry,Oxford,Cambridge,Nottingham,Sheffield,Newcastle,Belfast,Bath,York,Brighton,Southampton}
+@attribute date string
+@attribute description string
+@attribute eventType {Conference,Wedding,Workshop,Party}
+
+@data
+Oxford,2025-03-15,'congress tech forum',Conference
+Edinburgh,2025-07-22,'innovations symposium symposium professional',Conference
+Nottingham,2025-10-12,'professional tech convention innovations conference',Conference
+Liverpool,2025-10-12,'convention summit tech',Conference
+Brighton,2025-07-01,'tech professional tech',Conference
+Edinburgh,2025-03-05,'AI innovations innovations congress panels',Conference
+Edinburgh,2025-07-22,'industry trends meeting industry',Conference
+York,2025-11-25,'conference speakers professional conference',Conference
+Oxford,2025-11-25,'summit convention experts panels',Conference
+Nottingham,2025-02-20,'trends speakers panels industry panels',Conference
+Oxford,2025-10-12,'innovations innovations innovations seminar',Conference
+London,2025-05-10,'conference trends convention',Conference
+Birmingham,2025-07-01,'innovations congress speakers',Conference
+Southampton,2025-11-02,'convention industry panels',Conference
+Liverpool,2025-08-15,'professional assembly tech',Conference
+London,2025-11-02,'convention technology innovations seminar',Conference
+Belfast,2025-03-05,'congress experts technology technology tech',Conference
+Glasgow,2025-09-03,'panels seminar assembly speakers convention',Conference
+Nottingham,2025-11-02,'convention innovations symposium AI',Conference
+Nottingham,2025-11-25,'AI assembly forum symposium',Conference
+Cardiff,2025-11-25,'meeting summit convention congress convention',Conference
+Brighton,2025-07-22,'summit tech industry summit',Conference
+Belfast,2025-02-20,'conference technology symposium summit',Conference
+Leeds,2025-06-10,'tech forum tech tech innovations',Conference
+Coventry,2025-02-20,'trends summit assembly seminar summit',Conference
+Nottingham,2025-06-10,'celebration groom reception vows',Wedding
+Southampton,2025-08-15,'intimate bride romantic love formal',Wedding
+Sheffield,2025-10-12,'groom traditional reception marriage',Wedding
+Sheffield,2025-08-15,'family formal family',Wedding
+Coventry,2025-07-01,'love venue wedding',Wedding
+Oxford,2025-11-25,'family venue bride traditional love',Wedding
+Liverpool,2025-11-25,'ceremony love marriage garden garden',Wedding
+Bath,2025-11-25,'couple bride elegant formal',Wedding
+Cardiff,2025-06-10,'couple vows garden',Wedding
+Oxford,2025-06-10,'love vows family',Wedding
+Manchester,2025-02-20,'vows private garden bride ceremony',Wedding
+Edinburgh,2025-03-15,'traditional traditional private',Wedding
+Cambridge,2025-07-22,'wedding intimate union',Wedding
+Cardiff,2025-05-10,'traditional groom venue wedding family',Wedding
+Cambridge,2025-05-10,'groom groom marriage',Wedding
+Birmingham,2025-07-01,'romantic elegant vows groom traditional',Wedding
+Bristol,2025-01-15,'wedding formal traditional celebration couple',Wedding
+York,2025-03-15,'ceremony garden couple reception',Wedding
+Newcastle,2025-06-10,'reception garden garden',Wedding
+Glasgow,2025-03-05,'formal union venue marriage venue',Wedding
+Belfast,2025-11-25,'wedding couple bride',Wedding
+Newcastle,2025-04-18,'formal reception ceremony groom celebration',Wedding
+Bristol,2025-07-22,'elegant intimate intimate elegant garden',Wedding
+Cambridge,2025-10-12,'venue couple intimate',Wedding
+Cambridge,2025-07-22,'garden traditional formal union',Wedding
+York,2025-06-10,'workshop practical learn',Workshop
+Nottingham,2025-07-01,'course beginner workshop training',Workshop
+Bath,2025-08-15,'learn certification workshop instructor bootcamp',Workshop
+Brighton,2025-06-10,'learn practical techniques educational hands-on',Workshop
+Birmingham,2025-03-05,'educational training skills',Workshop
+Nottingham,2025-09-03,'bootcamp programming basics hands-on practical',Workshop
+Belfast,2025-10-12,'learn programming workshop',Workshop
+Sheffield,2025-07-01,'course advanced development hands-on',Workshop
+Manchester,2025-01-15,'workshop introduction beginner hands-on',Workshop
+Bristol,2025-08-15,'skills development basics',Workshop
+Coventry,2025-03-15,'instructor techniques instructor skills hands-on',Workshop
+Newcastle,2025-03-15,'practical introduction hands-on learn tutorial',Workshop
+Southampton,2025-10-12,'workshop techniques advanced introduction educational',Workshop
+Newcastle,2025-03-15,'bootcamp bootcamp training basics advanced',Workshop
+London,2025-07-22,'skills class bootcamp advanced educational',Workshop
+Manchester,2025-11-02,'tutorial hands-on beginner',Workshop
+Liverpool,2025-12-31,'learn class beginner',Workshop
+York,2025-06-10,'techniques workshop educational educational learn',Workshop
+York,2025-07-22,'hands-on basics skills',Workshop
+Glasgow,2025-08-15,'bootcamp basics skills',Workshop
+Newcastle,2025-04-18,'bootcamp techniques class certification',Workshop
+Liverpool,2025-07-22,'introduction course basics basics',Workshop
+Brighton,2025-01-15,'techniques tutorial development techniques techniques',Workshop
+Manchester,2025-03-05,'introduction hands-on instructor hands-on',Workshop
+Newcastle,2025-05-10,'introduction basics skills',Workshop
+Brighton,2025-03-15,'event birthday festivity',Party
+Oxford,2025-02-20,'drinks anniversary celebrate food party',Party
+Manchester,2025-04-18,'drinks entertainment birthday music dance',Party
+Edinburgh,2025-07-22,'celebrate holiday graduation gathering birthday',Party
+Cardiff,2025-02-20,'dance social food dance',Party
+York,2025-07-22,'new year new year gathering',Party
+Leeds,2025-11-02,'social event social birthday festivity',Party
+Liverpool,2025-04-18,'drinks drinks food',Party
+Newcastle,2025-12-31,'bash entertainment bash',Party
+York,2025-09-03,'bash gathering event festivity celebrate',Party
+Birmingham,2025-08-15,'reunion bash celebrate fun',Party
+Belfast,2025-01-15,'graduation festivity entertainment',Party
+Coventry,2025-07-22,'celebrate celebration celebrate dance celebrate',Party
+Belfast,2025-04-18,'festivity festivity new year music',Party
+Sheffield,2025-01-15,'new year food graduation reunion festivity',Party
+Brighton,2025-07-22,'food reunion dance entertainment',Party
+Southampton,2025-05-10,'music music celebrate reunion',Party
+Bristol,2025-11-25,'party drinks holiday graduation',Party
+Cardiff,2025-08-15,'celebration anniversary reunion entertainment',Party
+London,2025-12-31,'music drinks social music party',Party
+Belfast,2025-10-12,'bash food gathering dance dance',Party
+Liverpool,2025-02-20,'celebration social reunion entertainment',Party
+Cambridge,2025-07-01,'celebration fun dance food',Party
+Cardiff,2025-11-02,'event holiday dance celebrate graduation',Party
+Belfast,2025-03-05,'music social dance celebration',Party

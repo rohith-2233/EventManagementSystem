@@ -1,0 +1,12 @@
+com\mycompany\eventmanagement\servlet\RSVPServlet.class
+com\mycompany\eventmanagement\model\Event.class
+com\mycompany\eventmanagement\servlet\DisplayEventsServlet.class
+com\mycompany\eventmanagement\dao\EventDAO.class
+com\mycompany\eventmanagement\util\ValidationUtil.class
+com\mycompany\eventmanagement\dao\DatabaseConnection.class
+com\mycompany\eventmanagement\model\RSVP.class
+com\mycompany\eventmanagement\servlet\DeleteEventServlet.class
+com\mycompany\eventmanagement\dao\RSVPDAO.class
+com\mycompany\eventmanagement\servlet\SearchEventsServlet.class
+com\mycompany\eventmanagement\servlet\EditEventServlet.class
+com\mycompany\eventmanagement\servlet\AddEventServlet.class
